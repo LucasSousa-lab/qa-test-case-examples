@@ -2,13 +2,13 @@
 
 This repository contains examples of manual testing documentation.
 
-## Login Test Case
+## Data Entry into the Dashboard
 
 Steps:
-1. Open login page
+1. Open data entry page
 2. Insert valid email
-3. Insert password
-4. Click login
+3. Insert name
+4. Click in "insert"
 
 Expected Result:
 User should be redirected to the dashboard.
