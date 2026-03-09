@@ -1,15 +1,15 @@
 # Bug Report Example
 
-Title: Login button not responding
+Title: Insert button not responding
 
 Steps to reproduce:
 
-1. Open login page
+1. Open data entry page
 2. Enter credentials
-3. Click login
+3. Click "Insert"
 
 Expected result:
-User logs in
+Data is saved
 
 Actual result:
 Nothing happens
